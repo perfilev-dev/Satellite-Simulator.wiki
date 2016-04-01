@@ -22,4 +22,6 @@ https://localhost:5000/method/satellites.get?satellite_ids=66748&fields=eccentri
 
 :'''Параметры:'''
 :* ''satellite_ids'' - перечисленные через запятую номера спутников в базе данных NORAD;
-:* ''epoch'' - 
+:* ''date_from'' - дата начала расчета (timestamp в секундах);
+:* ''date_to'' - дата окончания расчета (timestamp в секундах);
+:* ''sample'' — период вычислений в секундах ''(по умолчанию: 300 сек)''.
