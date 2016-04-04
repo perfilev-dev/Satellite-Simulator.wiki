@@ -12,7 +12,7 @@ https://localhost:5000/method/satellites.get?satellite_ids=66748&fields=eccentri
 
 Возвращает список спутников.
 
-'''Пока без параметров.'''
+''Пока без параметров.''
 
 ==== satellites.getDetail ==== 
 
