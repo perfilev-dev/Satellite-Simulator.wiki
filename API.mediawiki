@@ -24,9 +24,19 @@ https://localhost:5000/method/satellites.get?satellite_ids=66748&fields=eccentri
 :* ''satellite_ids'' - перечисленные через запятую номера спутников в базе данных NORAD;
 :* ''fields'' - список дополнительных полей, которые необходимо вернуть.  Доступные значения: ''classification, launch_year, launch_number, launch_piece, epoch_year, epoch, bstar, version, inclination, node_ascension, eccentricity, perigee, mean_anomaly, mean_motion, revolutions.''
 
-==== satellites.getOrbit ==== 
+==== satellites.getCZML (deprecated) ==== 
 
 :Возвращает рассчитанную траекторию для указанных спутников в json-формате Cesium.
+
+:'''Параметры:'''
+:* ''satellite_ids'' - перечисленные через запятую номера спутников в базе данных NORAD;
+:* ''date_from'' - дата и время начала расчета (в формате ISO 8601);
+:* ''date_to'' - дата и время окончания расчета (в формате ISO 8601);
+:* ''sample'' — период вычислений в секундах ''(по умолчанию: 300)''.
+
+==== satellites.getOrbit ==== 
+
+:Возвращает рассчитанную траекторию для указанных спутников в виде массива [ts1, x1, y1, z1, ts2, x2, ...], где ts — время в секундах относительно date_from, а x,y,z — декартовы координаты объектов. 
 
 :'''Параметры:'''
 :* ''satellite_ids'' - перечисленные через запятую номера спутников в базе данных NORAD;
